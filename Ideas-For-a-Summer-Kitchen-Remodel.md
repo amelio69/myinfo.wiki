@@ -1,0 +1,14 @@
+Are you looking for ways to spruce your kitchen up this summer? If so, you will want to keep reading to find ways that are trendy and will look amazing in your home. These kitchens remodel ideas will bring a smile to your face once the process has been completed.
+New cabinets could be your focus when you do a kitchen remodel. If you are fed up with dirty white cabinets, perhaps you will decide to go with black ones. Or if you have cherry or walnut, you might be sick of the wood look. In that case, you may wish to add some color to your kitchen. You may consider adding country green or yellow cabinets. 
+
+Teal is a great color choice for cabinets in the kitchen too, as is sky blue.
+What happens if you can not afford to go that big? If your kitchen cabinets are still in good shape, you can have them refaced. If you want, painting the cabinets is also an option. And you would be very surprised by how just adding new hardware to the existing cabinets can help spruce up an area.
+
+Moving on to the backsplash, if you do not have one now, know that it adds a lot to the look of your kitchen. And just simply changing one out can add a huge impact on your kitchen remodel. If you use subway tile, you can decide upon the pattern. There are also a lot of color choices you can pick from. Some are solid colors while others have several colors mixed into them.
+
+Marble countertops are very fashionable and trendy when it comes to kitchens. We adore how they look. If you have a budget but are allowing yourself to splurge on one thing, marble countertops could be the way to go. There are countless varieties that homeowners have a choice of, and it will look great when paired up with different color combinations and backsplashes.
+Flooring can make a huge impact on how your kitchen looks as well. Hardwood floors look amazing in kitchens, and many looks can be achieved with them. Oak and walnut are two of the most popular choices. These woods are durable and appealing. If you are not sure of these woods, consider cherry as an alternative.
+
+One trend that is hot right now is open shelving. This is a concept that looks great as long as you are organized. And who knows, maybe with open shelving you will stay organized. And by adding this popular type of shelving to your kitchen makeover, it can make the kitchen seem bigger.
+If you like the idea of openness but do not care for the shelf look, consider adding cabinets that have glass fronts on them.
+A [kitchen remodel](https://www.hybridgc.com/kitchen_remodel/) can make a home worth more, but also provides the family with a nice area where they can cook meals together and entertain. By updating the kitchen, it will be a very wise investment.
