@@ -1,0 +1,15 @@
+VR is not a new word to many of us. It is a term to describe the ongoing era of playing a game with virtual reality technology. Such games can be played by gamers either standalone or using specialized consoles or at the same time with sophisticated laptops or personal computers having advanced functions. Virtual reality games give their players an immersive experience of game action. From a first-person perspective, VR games use either virtual reality headsets or a sort of multi-projected environment. 
+
+The scenes depict truly realistic images and sound. These affect the gamer’s physical presence.
+Today you are here to learn about the top VR games that are suitable for every kind of taste. These virtual reality games will give the players an opportunity for an immersive gaming experience. 
+
+All the games described below are first-person shooters as well as multiplayer modes. You will feel many sensations that are gentle, thoughtful, and plenty more effects. 
+
+So, at this point grab your VR headset and set back to start playing and enjoy the VR experience you have long been waiting for. Therefore, you are at the right place to learn more about the top three VR games that will spike your nerves.
+Star Wars: Squadrons The Star Wars: Squadrons is a multiplatform game available from Motive Studios. It is the game that will fulfill the dreams of many of us. This game lets you play as a gamer in two characters. 
+
+You can be both the Rebel and the Imperial pilots. While in the game, you will combat from ship to ship. It is also a combat-focused game for flight simulation. Moreover, making it an ideal game for a VR experience. Playing the game with a virtual reality headset will add more excitement to both single players along multi-players while you whizz around the space in either a TIE Fighter or an X-Wing. Hence, take some time and make the most from this game.
+
+Trover Saves the Universe Coming from the team at Squanch Games and founded by Justin Roiland, the game Trover Saves the Universe is known to be the best comedy VR game. Furthermore, this game looks more like an adventure-rich game with several different characters. You will be surprised by all the ridiculous missions it has to present to you. This VR game is packed with awesome hilarious voices, colorful scenes, bizarre stories, and much more. You will be surprised to know that this game has been around since the year 2019 on Nintendo Switch, PS4, and Xbox One. However, as of June 2020, the game has been developed to support the Oculus VR headset.
+
+Finally, you can get around some other interesting VR games where movements are common. This will act as if you have been teleported in the game. If you are searching for the top [virtual reality games](https://xgsvrcade.com/games/) then you are at the right place. These two VR games will make you have an immersive gaming experience. Therefore, why wait! Go and grab your today.
