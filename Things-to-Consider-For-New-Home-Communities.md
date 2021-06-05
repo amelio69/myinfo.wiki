@@ -1,0 +1,13 @@
+Buying a new house is a fun and exciting time.  You can pick how many bedrooms you want, if you want a large or small lawn, or if you have a two or three-stall garage.  Then there is the house layout and if you want a one a two-story house.  Or perhaps you will go with a three-story home!  Whatever you decide, there are a few things you should consider when thinking about new home communities.  
+
+One of the first things to understand about new home communities is that you will need to abide by specific rules for what the outside of your home looks like.  If you are on board with this, then you can move on to other things you must contemplate. 
+
+Something else you will need to decide is if you want to be one of the first ones in the new home community or one of the last to build.  If you are one of the first ones to build, you will have the advantage of picking which lot you want.  You may be able to pick a triangular-shaped lot where you get the most out of your backyard.  Or perhaps you can go with a corner lot so you do not have neighbors on both sides of you.  If you have kids, you may consider being close to the park, but if you like to golf, and there is a golf course in the new home community, you may wish to pick a lot closer to that.  
+
+Another thing to consider is the color of your home.  If you are one of the first to pick, you will have more color choices.  Builders are often against a cookie-cutter home, so rarely will you see two houses beside each other that have the same elements.  Therefore, if the house beside you already picked blue siding with white shutters, you may not be offered that option.  
+
+Many new home communities will have their own “town”.  Here you will find a lot of activities that you can do without ever leaving the area.  Many of these communities have grocery stores where fresh meats and produce are offered.  They might offer an ice cream shop, a coffee shop, a bakery, or a bistro.  Some could even offer a general store where you can pick up small gifts, books, treats, and much more.  Grab pizza with a friend or meet up with the neighbors for an after-work beverage.  Spend a night on the town without ever having to drive.  
+
+Other areas that are offered in these communities may be parks and playgrounds for kids, a pool or a pond, walking trails, biking trails, tennis courts, dog parks, and much more.  You may rarely have to leave your community for things you may need or want to do.  
+
+If all of this sounds like an amazing experience, know this is the life you could have if you pick the right [new home communities](https://northriverranch.com/) in your area.  These communities offer a lot of things for both small and large families, and couples of every age.  
