@@ -1,4 +1,4 @@
-When people think of others as having OCD, they often may not realize that there are different types of the disorder.  If we think about it, not much is understood about [OCD disorder](https://advantagementalhealthcenter.com/dealing-with-ocd-symptoms/)s. Those that do not have it is confused as to why a person would have such a behavior.  And those that have it are uncertain why they have OCD. 
+When people think of others as having OCD, they often may not realize that there are different types of the disorder.  If we think about it, not much is understood about OCD disorders. Those that do not have it is confused as to why a person would have such a behavior.  And those that have it are uncertain why they have OCD. 
 
 OCD disorder, which stands for obsessive compulsion disorder, can be either an obsession or a compulsion.  While we often hear of individuals that are neat freaks being labeled as OCD, there is a lot more to it than that. 
 
@@ -11,4 +11,4 @@ Hoarding - This type of activity is highly recognized by individuals that simply
 Ruminations - This behavior occurs when a person continuously cycles through negative thoughts.  These are indulged upon instead of suppressing them. 
 Intrusive thoughts - These thoughts are generally disturbing to the individual that has them.  They could be sexual thoughts, religion, magical thinking, relationships or violence, body sensations, or symmetry and order.  
 
-If you suffer from OCD disorder, know that you are not alone.  Many individuals have been successfully treated for this disorder.  Talk to your physician today to see what treatments are available for you.  
+If you suffer from [OCD disorder](https://advantagementalhealthcenter.com/dealing-with-ocd-symptoms/), know that you are not alone.  Many individuals have been successfully treated for this disorder.  Talk to your physician today to see what treatments are available for you.
