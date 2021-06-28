@@ -1,0 +1,15 @@
+With a whirlwind of a year last year, and quite the start to this year due to the pandemic, it may cross your mind what will happen if your bank fails.  What will you do?  How will the institution handle everything?  And what are the reasons for a failed bank assumption anyways?
+
+There are a few reasons as to why there may be a failed bank assumption.  Probably the largest reason for this is that the financial institution's assets have dropped beneath the business assessment of their liabilities.  These liabilities are a commitment that the bank has to both its creditors and depositors.  Oftentimes the aforementioned will occur if a bank has suffered extremely on investment.  Banks could demand years to recover uninsured collateral during a financial institution sinking.
+
+Bad loans are another common issue with failed bank assumptions.  The aforementioned may be due to the institution taking risks with mortgage companies, overseas, or investment trusts that just wind up causing issues that allow them to fail.
+
+When we look at failed bank assumptions, we also see illiquidity.  This occurs when there are assets that can’t be sold fast simply because there are not enough interested parties.  It can also occur if assets have been turned into cash, making value lost.  Common examples of this include vehicles, loans, stocks, antiques, or homes.
+
+One thing you must remember is that it is difficult to predict if there will be a failed bank assumption.  However, know that the FDIC monitors financial institution’s performance and enforces regulations.  These regulations are needed to maintain the bank.  Each bank has a minimum amount the government says must be in their coffers.  The government also says how much can be charged for fees and what the deposit insurance is.
+
+So what happens to your money or assets when the institution crashes?  Are you just out of luck?  Thankfully, the FDIC will step in.  Institutions that are protected by the FDIC will reimburse their account holders up to $250,000 per account per financial institution.
+
+The FDIC will never announce that the financial building has gone under, nor will they tell anyone when they are going to be acquired by another one.  They will obtain a bank to obtain the busted bank.  In this case, the customers may not even know it is happening until they receive a letter stating so.  Many of these banks allow their customers to continue to use the checks and debit cards they currently possess.
+
+With such an epidemic now, you must find out if your finances are protected in case there would be a [failed bank assumption](https://www.banksmart.com/failed-bank-assumption/).  Be certain to make sure any financial assets or products you possess are protected should the bank fail.  Do not be afraid to ask when you are setting up your accounts at a financial institution.  And if you already have accounts set up, it is not too late to inquire if they are insured by the FDIC and what will occur if there is a bank failure.
