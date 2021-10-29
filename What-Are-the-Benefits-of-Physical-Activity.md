@@ -1,0 +1,15 @@
+We have all been told numerous times by our health care teams that we need physical activity in our lives.  It does not matter if we exercise five days a week for half an hour each time or do ten minutes spurts twice a day every day of the week.  As long as we are moving our bodies, we will see the benefits of physical activity.  
+
+One thing that many do not realize is that brain health is dependent upon what you do for your body.  Therefore, it is essential to be sure to include physical activity in your day.  This could include swimming laps with a friend, going for a walk with your family, taking an exercise class, doing yoga, going for a hike or bike ride, or playing tennis.  If none of these appeals to you, consider playing a game of hoops with the guys, joining a baseball or volleyball team, or jumping on your treadmill right after you wake up in the mornings. 
+
+Those that suffer from anxiety can see a huge benefit from exercising.  With continued exercise, judgment skills will sharpen.  Even those that suffer from depression can benefit from physical activity.  
+
+Another benefit of physical activity is that you will sleep better!  The activity will help wear your body down, therefore, you can get some REM sleep, which is needed by everyone every single night. 
+
+And we can not forget about just feeling better about ourselves.  If your joints are achy, or you feel many years older than you are, you need some exercise in your life.  While it may hurt a bit, once you get started and your body gets used to the movement, you will begin to see a difference.  
+
+Many individuals know that there are many benefits of physical activity, but they can not handle the high impact.  Or they have a condition, such as fibromyalgia, that makes it hurt with every single move.  Therefore, you can get into a pool and walk.  Or you could do various exercises, such as leg lifts.  If you are not certain what exercises you can do, you can always as a physical therapist what exercises you need to do in a pool.  They will even tell you that if you once enjoyed running, you can run in a pool. 
+
+Of course, we are not going to forget about weight management.  Many individuals exercise to keep their weight steady, while others exercise to lose weight.  Regardless of why you are exercising for weight loss or maintenance, any exercise can also help reduce the risk of cardiovascular disease, some forms of cancer (bladder, colon, breast, kidney, lung, etc.), type 2 diabetes, and other illnesses.  Those that exercise will also see an improvement in their muscle and bone health, and help them live a longer, healthier life that is full of quality.  
+
+With so many [benefits of physical activity](https://northriverranch.com/five-reasons-why-regular-physical-activity-improves-your-life/), it is no wonder why so many doctors urge their patients to get physical exercise.  Once you find what you like to do, keep going.  The benefits will keep getting greater and greater once you have begun.  
